@@ -1,9 +1,10 @@
-@import "tailwindcss";
-
+/* 1. Externe Schriftarten müssen GANZ NACH OBEN */
 @import url("https://fonts.googleapis.com/css2?family=Georama:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap");
 
+/* 2. Tailwind v4 Kern-Import (nur einmal!) */
 @import "tailwindcss";
 
+/* 3. Globale Element-Styles */
 html,
 body {
   width: 100dvw;
@@ -15,6 +16,7 @@ body {
   background-position: center;
 }
 
+/* 4. Konfigurationen und Utilities (@theme & @utility) */
 @theme {
   --font-georama: "Georama", sans-serif;
   --font-roboto: "Roboto Mono", monospace;
@@ -33,6 +35,7 @@ body {
   @apply absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2;
 }
 
+/* 5. Custom Layers (@layer base, components, etc.) */
 @layer base {
   main {
     @apply w-dvw h-dvh overflow-hidden;
