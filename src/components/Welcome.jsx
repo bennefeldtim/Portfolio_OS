@@ -88,7 +88,7 @@ const Welcome = () => {
                 {renderText("Hey, I'm Tim! Welcome to my", "text-3xl font-georama", 100)}
             </p>
             <h1 ref={titleRef} className="mt-7">
-                {renderText("OS Portfolio", "text-9xl italic font-georama")}
+                {renderText("Test OS", "text-9xl italic font-georama")}
             </h1>
 
             <div className="small-screen">
